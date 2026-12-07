@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-07",
+  "scope": "A3, eight retained real GLM5.3-Flash BF16 layers, TP2 DP2 EP4, FULL_DECODE_ONLY versus eager",
+  "ascend_base": "6c6c551857ddd80f4ddd97126d03c4681cb275a3",
+  "vllm_core": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
+  "combined_validation_source": "91cf273e2c21f5949586e158908f8fda5659b2d9",
+  "software": {
+    "cann": "9.3.0.P253",
+    "torch": "2.13.0+cpu",
+    "torch_npu": "2.13.0.post1",
+    "image_id": "sha256:778134b30f92b666632359fc9b21e496de7c2065229fb994c43bd2177f0b5850"
+  },
+  "dependencies": [
+    {
+      "number": 23080,
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23080",
+      "head_sha": "56bf10c0c649581d5d9c72934a630fde5378dc87"
+    },
+    {
+      "number": 23380,
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23380",
+      "head_sha": "66596335597194fe1e262094247d3a58d954a5f7"
+    },
+    {
+      "number": 23432,
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23432",
+      "head_sha": "74188247d80b70f4ebcb681637ecc419cda54eb2"
+    },
+    {
+      "number": 23475,
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23475",
+      "head_sha": "5a28abec1fdaa76452135bdf0af402429db9240b"
+    },
+    {
+      "number": 23476,
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23476",
+      "head_sha": "66f020cbd38cb579cf1ddfcbf5ed8fcec1079077"
+    },
+    {
+      "number": 23381,
+      "url": "https://github.com/vllm-project/vllm-ascend/pull/23381",
+      "head_sha": "10a8ce5cecf8d9ccef6a5ae5b9d2d854ecc6d8d5"
+    }
+  ],
+  "kda_overlay": {
+    "issue": "https://github.com/flashserve/flash-linear-attention-npu/issues/1410",
+    "main_fix": "https://github.com/flashserve/flash-linear-attention-npu/pull/1415",
+    "changed_files": {
+      "op_impl/ai_core/tbe/fla_npu_transformer_impl/ascendc/chunk_kda_fwd_prepare/arch22/chunk_kda_fwd_prepare_vector.h": {
+        "before": "aac2bae862bd897a0fd75145a0e98cb16682effe375be53156212f71654b5506",
+        "after": "dffdbdf42120b07ffb3d1bee7ce4d14c9479e357ff4fb822c513de02188d3126"
+      },
+      "op_impl/ai_core/tbe/kernel/ascend910_93/chunk_kda_fwd_prepare/ChunkKdaFwdPrepare_ab956e5eb2ff99416b2f5173e788663a.o": {
+        "before": "f27aa66b3c3e0f9bdb2ab5eafd3c988cc59b094893bf203c6009a5f88862eef3",
+        "after": "ec99521a14c6a3f7a9077419b7e33c0f39c761804dddef0bbc9b8ea5651a893f"
+      },
+      "op_impl/ai_core/tbe/kernel/ascend910_93/chunk_kda_fwd_prepare/ChunkKdaFwdPrepare_375ce9d41fcc2d706267f3750942ed8e.o": {
+        "before": "b7da33036bf0bd2b9a94c58249bc998e8254dba9dc771de6b35ee6227787bb02",
+        "after": "400db143f21e40d4347f78229fc4f5d20b9e55cf8d4b883a998e5cf30af7fd74"
+      },
+      "op_impl/ai_core/tbe/kernel/ascend910_93/chunk_kda_fwd_prepare/ChunkKdaFwdPrepare_171e9a19df4c0d44ca00a177d8fe300c.json": {
+        "before": "eafdaf63d66e37e342318487810535775b2f7a31337410c5c6d480d3b2905f24",
+        "after": "dd77939ff23b0d8f86f5651fe9eaaedddf0866e5104c1969d3055a1a9bb57f3c"
+      },
+      "op_impl/ai_core/tbe/kernel/ascend910_93/chunk_kda_fwd_prepare/ChunkKdaFwdPrepare_171e9a19df4c0d44ca00a177d8fe300c.o": {
+        "before": "9246b22c1799d02365698f6ea3ca17e6f6a858781c691fa964c1a7c885488c6e",
+        "after": "f4eb7a0f58b860c9e13d8ef2db4115de5b5610410aedb7a57033b78fe0fddd36"
+      },
+      "op_impl/ai_core/tbe/kernel/ascend910_93/chunk_kda_fwd_prepare/ChunkKdaFwdPrepare_9a5c7ba661140e04d3bf3c972e6629a6.json": {
+        "before": "2d74cba810caf973df854349afe4094a354843c97398ffa9f19a96d2f59ed320",
+        "after": "588cae39cc4ac6e47e460feef92ea1c6830d702b2546aa80571c654c263db358"
+      },
+      "op_impl/ai_core/tbe/kernel/ascend910_93/chunk_kda_fwd_prepare/ChunkKdaFwdPrepare_375ce9d41fcc2d706267f3750942ed8e.json": {
+        "before": "a5f95a600f84e643e4fb6efe9cf80963965566bfb3bdd745bc8b1aa2c529a432",
+        "after": "31e7e7569cbbcc0223398baa0411727335a5adbfc004f994a42cbd0b13cfe3bb"
+      },
+      "op_impl/ai_core/tbe/kernel/ascend910_93/chunk_kda_fwd_prepare/ChunkKdaFwdPrepare_ab956e5eb2ff99416b2f5173e788663a.json": {
+        "before": "5d8e77d71c8512c47b99acbb19a655fc1c83da8a9b2a01f7aa05007a1a2d46c8",
+        "after": "ac187f605f8b326b53db6592662ae57573fb641b24e96f118ffc8700dcb8e370"
+      },
+      "op_impl/ai_core/tbe/kernel/ascend910_93/chunk_kda_fwd_prepare/ChunkKdaFwdPrepare_9a5c7ba661140e04d3bf3c972e6629a6.o": {
+        "before": "ef57dac0ee2ce18d7cb4784b00818f2f86dd72c80faebcad27aa842bb90d84f2",
+        "after": "b65f4adb6505b17cddbb75b86a1d84f45f20eef581c660e33a13a21d0d8bb766"
+      }
+    },
+    "other_operator_files_byte_unchanged": true,
+    "native_host_libraries_unchanged": true
+  },
+  "results": {
+    "cpu": {
+      "total": 824,
+      "passed": 824,
+      "failed": 0,
+      "skipped": 0
+    },
+    "native_modules": {
+      "total": 59,
+      "passed": 55,
+      "failed": 0,
+      "skipped": 4
+    },
+    "native_b8": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    "model_modes": {
+      "complete-eager-v3": {
+        "status": "passed",
+        "requests": 513,
+        "checks": 255,
+        "passed_checks": 255,
+        "max_selected_logprob_diff": 0.0
+      },
+      "complete-full-v2": {
+        "status": "passed",
+        "requests": 513,
+        "checks": 255,
+        "passed_checks": 255,
+        "max_selected_logprob_diff": 0.0
+      }
+    },
+    "paired_responses": 513,
+    "maximum_selected_token_logprob_difference": 0.0,
+    "maximum_first_step_common_top20_logprob_difference": 0.0,
+    "graphs": [
+      {
+        "pid": "48893",
+        "captures": 2,
+        "unique_graphs": 2,
+        "descriptors": [
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=1, num_reqs=1, uniform_token_count=1, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=1, num_reqs=1, uniform_token_count=1, max_query_len=None, num_active_loras=3, num_ubatches=1)"
+        ],
+        "replays": 4116,
+        "profile_phase_replays": 102,
+        "ep_rank": [
+          0
+        ]
+      },
+      {
+        "pid": "48894",
+        "captures": 2,
+        "unique_graphs": 2,
+        "descriptors": [
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=1, num_reqs=1, uniform_token_count=1, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=1, num_reqs=1, uniform_token_count=1, max_query_len=None, num_active_loras=3, num_ubatches=1)"
+        ],
+        "replays": 4116,
+        "profile_phase_replays": 102,
+        "ep_rank": [
+          1
+        ]
+      },
+      {
+        "pid": "48895",
+        "captures": 2,
+        "unique_graphs": 2,
+        "descriptors": [
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=1, num_reqs=1, uniform_token_count=1, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=1, num_reqs=1, uniform_token_count=1, max_query_len=None, num_active_loras=3, num_ubatches=1)"
+        ],
+        "replays": 4116,
+        "profile_phase_replays": 102,
+        "ep_rank": [
+          2
+        ]
+      },
+      {
+        "pid": "48896",
+        "captures": 2,
+        "unique_graphs": 2,
+        "descriptors": [
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=1, num_reqs=1, uniform_token_count=1, max_query_len=None, num_active_loras=0, num_ubatches=1)",
+          "BatchExecutionDescriptor(cg_mode=<CUDAGraphMode.FULL: 2>, num_tokens=1, num_reqs=1, uniform_token_count=1, max_query_len=None, num_active_loras=3, num_ubatches=1)"
+        ],
+        "replays": 4116,
+        "profile_phase_replays": 102,
+        "ep_rank": [
+          3
+        ]
+      }
+    ],
+    "kda_prepare_repeats": 64,
+    "kda_forward_calls": 512
+  },
+  "source_patches": {
+    "standalone_b7_sha256": "31206e01e90817ee0069547cfe1322d444b1496e8b9516cf46f6f9d3ccf13a7b",
+    "combined_patch_sha256": "09c1a39129b8896230049d86b0dfbb903b25e2c7594c1a0cb09ed9c6fa60be14"
+  },
+  "raw_evidence_zip_sha256": "b71d6c546f5bcb10ce1e0749500446fc1121e27b990fc96d22f7b4619545061b",
+  "remaining_acceptance": [
+    "A5 backend",
+    "quantized MoE FULL including W8A8",
+    "original 45-layer model with this combined revision",
+    "HF/full-vocabulary alignment and dataset accuracy",
+    "production latency/throughput and peak-memory acceptance"
+  ],
+  "profiling": "Optional four-rank raw collection exists; CANN timeline export failed. Not counted as accepted operator-profile evidence.",
+  "performance": "B8 performance comparison excluded at user request. A single control measurement is not a comparison."
+}

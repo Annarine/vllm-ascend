@@ -1,0 +1,13 @@
+--- a/op_impl/ai_core/tbe/fla_npu_transformer_impl/ascendc/chunk_kda_fwd_prepare/arch22/chunk_kda_fwd_prepare_vector.h
++++ b/op_impl/ai_core/tbe/fla_npu_transformer_impl/ascendc/chunk_kda_fwd_prepare/arch22/chunk_kda_fwd_prepare_vector.h
+@@ -562,8 +562,8 @@
+         if constexpr(Norm!=0 && Gate!=0) {
+             WholeReduceMax(small_,work_[12288],64,2*bands*(bands+1),1,1,8,
+                            ReduceOrder::ORDER_ONLY_VALUE);
+-            // The following drained Aqk Write has V->MTE3->V ordering, which
+-            // also retires this reduction before the second-stage reduction.
++            // Aqk is asynchronous; order the next Vector reduction explicitly.
++            PipeBarrier<PIPE_V>();
+         }
+         // Packed masks were initialized once. The selected FP32 zeros cast
+         // to the same +0 BF16 bits as the former per-row Duplicate operations.
