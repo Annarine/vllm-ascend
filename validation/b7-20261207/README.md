@@ -12,7 +12,7 @@ The original validated combined checkout was
 
 | Component | Role |
 | --- | --- |
-| B7 PR | Native device-count AlltoAllV, capacity layouts, global adapter identity and the unquantized EP runner hooks |
+| Historical B7 prototype / current #24995 | Native device-count AlltoAllV and capacity layouts; the historical prototype also included B1-B3 runner prerequisites, which are excluded from the current isolated PR |
 | #23475 | B1-B3 metadata, expert residency and communication correctness |
 | #23380 | B6 Linear/fused-layout support |
 | #23432 | B4 callable MLA/SFA projection references |
@@ -76,3 +76,32 @@ failed in CANN and is not counted as operator-profile acceptance.
 The raw evidence bundle is retained with SHA-256
 `b71d6c546f5bcb10ce1e0749500446fc1121e27b990fc96d22f7b4619545061b`.
 All test services were stopped after validation.
+
+## Reconciled PR delivery (2026-12-07)
+
+`reconciliation-20261207.json` records the published PR heads separately from
+this original hardware snapshot. Missing local fixes have been returned to
+
+[#23080](https://github.com/vllm-project/vllm-ascend/pull/23080) (indexer), #23380 (fused wrapper selection), #23475 (expert IDs), #23476
+
+(the same correctness prerequisite) and #23381 (MLA initializer compatibility).
+
+[#23432](https://github.com/vllm-project/vllm-ascend/pull/23432) required no additional local functional change. Its reference scope was
+
+preserved. #24995 remains AlltoAllV-only at its separately recorded head.
+
+The updated individual CPU suites passed 96, 354, 67, 125 and 415 cases; the GLM
+feature suite passed 166 in the prerequisite combination, and the combined
+suite passed 828. All had zero failures, errors and skips. The JSON manifest
+maps each count to its source head, exact pytest arguments and sanitized JUnit
+file under `cpu-20261207/`. These counts overlap and must not be added together.
+
+Apply `reconciled-combined.patch` to the pinned main in the reconciliation
+manifest to reconstruct the CPU-tested combination. The original
+`combined.patch` and its SHA remain the historical NPU-tested source. No new
+NPU or performance run is claimed for the updated PR heads.
+
+The [reproduction entry](reproduce/README.md) supplies the full serving recipe,
+adapter-shape generator, per-DP matrix and eager/FULL comparator. All 36 final
+numerical response records are under `requests/`; their 513 pair comparisons
+can be recomputed offline. Earlier assertion-attempt artifacts are excluded.

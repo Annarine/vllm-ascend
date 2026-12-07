@@ -1,0 +1,146 @@
+{
+  "pinned_matrix_complete-eager-v3-dense-mlp.json": {
+    "original_sha256": "61f7923d7f866f124c4d5c043b7dd2a5cfa08326fb8d0476452187ace60530a0",
+    "published_sha256": "3a3d080840be11cf741989260b01cbc86e06850d5d9811841810cbb203928aa4"
+  },
+  "pinned_matrix_complete-eager-v3-embedding.json": {
+    "original_sha256": "e7485109687f5c92f9579c2cee1a09df463e8df50ea6a2844555786597942eec",
+    "published_sha256": "0fb8505b1cbeb7ef5b7d16cc23375a921a1b3ff6b6d500b7c7297cc55e548987"
+  },
+  "pinned_matrix_complete-eager-v3-experts.json": {
+    "original_sha256": "ceb4bb789f382c4d3a617b4373afcd5c0100f3b3341677dbe7357bc153c79868",
+    "published_sha256": "3957f4d45cfd97d3adfb37a92ce9d3441dbadcb036a4ad974e66f60183383215"
+  },
+  "pinned_matrix_complete-eager-v3-full.json": {
+    "original_sha256": "2552b27dc716668a285d353774e839ea31b9a403cebbaa1a78f9c788a7ffe747",
+    "published_sha256": "ce19c287d804148f54e956933df1d1e383118418daeee53904e9e2f850dabda2"
+  },
+  "pinned_matrix_complete-eager-v3-indexer-head.json": {
+    "original_sha256": "f668fed482ea39867f1bcba3f3c919b413b47528e641ad4e102a567c9e948c5f",
+    "published_sha256": "d7c5ab62c769136548a64dc400190ff237bab3dbc0906c4b2dc1cb0b10d50b69"
+  },
+  "pinned_matrix_complete-eager-v3-indexer-key.json": {
+    "original_sha256": "d255b9e57d6efccedf54758d769463ba3f9b7dd3b753bdda568a661a4b4ed406",
+    "published_sha256": "dddba5ef5f24d083fe2ba721ac907cb33f8caf64a65ab305aa3cd6d7d3bbdf41"
+  },
+  "pinned_matrix_complete-eager-v3-indexer-query.json": {
+    "original_sha256": "5274bf12999f13e9fc5b9fd9a4a627fcbd12cf7498c153b46f280fe5e1680acd",
+    "published_sha256": "1b3f253ca347b92025d86fc2cb21044997a7f656210c6c77a0f725311a8e620b"
+  },
+  "pinned_matrix_complete-eager-v3-kda-packed.json": {
+    "original_sha256": "63f16a6cba71464428fd46b5964450fda693ec6a9bc228d98dbbca336a6d9ea5",
+    "published_sha256": "b998b9a5c41d9b07d81445cce8561dfab35b75b3935bddaed5cddd7bbd798afd"
+  },
+  "pinned_matrix_complete-eager-v3-kda.json": {
+    "original_sha256": "86cd6a9aa1952ffcb40653e66b7d060b70e3a09564300daaf59ef65dbd174e12",
+    "published_sha256": "f608db1a86fdeeade99ddfbb7450900a9084dc6f58f1693fe8baacdf6f919831"
+  },
+  "pinned_matrix_complete-eager-v3-lm-head.json": {
+    "original_sha256": "9dc72affe2e4e0ce6f4d3fe773e2143390ba90ebf389c1f7f69307b58693c528",
+    "published_sha256": "24e168a5ce3ca8879d514bb402a5c2a9d0a383d9fe1ecbbb129069e1f53d68e9"
+  },
+  "pinned_matrix_complete-eager-v3-mla-fused-a.json": {
+    "original_sha256": "63dc8b803f5f3b4dfd97ef55c5925521dd3349b90e8e193f000d4c9aae99056c",
+    "published_sha256": "82e34f81aa3618bdcf5923ac81f5131bebf77587bf7136e862a8a0eff172bfef"
+  },
+  "pinned_matrix_complete-eager-v3-mla.json": {
+    "original_sha256": "38fecfca52641bde0985334233fad25f9ec62bfb241e526d914f91bb76ea1f84",
+    "published_sha256": "45ecb30c6a6d10061b618a4faa91598a370776d09400e68a4af41bbf75b40298"
+  },
+  "pinned_matrix_complete-eager-v3-shared-mlp.json": {
+    "original_sha256": "218d9f972da6919847133182591ca5ad9bc96b4c7c9942c202ae6ffa0a0d0374",
+    "published_sha256": "f8e554f33c4353003e0af2f3104a1026273a85fb2f6feaa914ca5af9309be312"
+  },
+  "pinned_matrix_complete-full-v2-dense-mlp.json": {
+    "original_sha256": "94e8060a8bb5f94cfacbfa952db3fbbb895a5e0d938a05ab03421d3a13edb890",
+    "published_sha256": "607da31473f8155fbee5123a059625c2a390a5a3a01a7cec58c8b04d263dac8c"
+  },
+  "pinned_matrix_complete-full-v2-embedding.json": {
+    "original_sha256": "3ba647a3c268c597a7ea38639c74097df7c889d9b292a01ae9df471ea4863d00",
+    "published_sha256": "afcc2c61f52abfbeeb8b9302bd5b7749fbf869cef0d91c1060d82b431629151d"
+  },
+  "pinned_matrix_complete-full-v2-experts.json": {
+    "original_sha256": "95be8196b7fce7e7a64e697cae0828d9c2be47d8b8c003e6a5854fd89a943372",
+    "published_sha256": "91aca489f8bfe8170738904f9e3aac91fc2ff4a08522dc7c22f678a6d7869d16"
+  },
+  "pinned_matrix_complete-full-v2-full.json": {
+    "original_sha256": "459a996d1ab4e4fd2d0f38fd6476a205b0df23fa63c27fb8ce5b62828befd077",
+    "published_sha256": "6f3e7b41fa85ab8234b6a7dfe73ca7cab3f54364c5ba6a80ea376d4f0c445693"
+  },
+  "pinned_matrix_complete-full-v2-indexer-head.json": {
+    "original_sha256": "d58f966b002eaee72f7b0ec7240322d1a2315e37e385e61b211535cbe0873ffb",
+    "published_sha256": "f554848e0006cd3ece58962437c30ee0f1b73c7dba5e6f41c1c84490e4607e70"
+  },
+  "pinned_matrix_complete-full-v2-indexer-key.json": {
+    "original_sha256": "aeb561bf9fa6cef507e6a22c5a3a0a554ba49c6cb0f23888c08aa435e322b1df",
+    "published_sha256": "a0899330218259d4cf0a92090f07cb2621f38710fc3df3033da48b20ae0d8579"
+  },
+  "pinned_matrix_complete-full-v2-indexer-query.json": {
+    "original_sha256": "c907fd3acec7b22be092a9989de705034a40670750ecdc407899db830851b2f2",
+    "published_sha256": "9ad8e6761eb28d5cfe79fef4b2531ed714339aa8091ca9d6a200e6bb47a00478"
+  },
+  "pinned_matrix_complete-full-v2-kda-packed.json": {
+    "original_sha256": "a3959552153ecaae666415142f73a893f9f6ae4319a046f8eee449162cef7fb7",
+    "published_sha256": "8155ac75d2ffeee0f08eb2d2b2d6bb66db08ccb4a53e210a96f1eeaca3e1bce1"
+  },
+  "pinned_matrix_complete-full-v2-kda.json": {
+    "original_sha256": "9a32e2805adb87188872e437e891e6524b3208e5e9d089229578003b201a9a7d",
+    "published_sha256": "6f2c3a16230e62bdbc507371479ee8a85d38b5955927e88b76e6a1cd87951660"
+  },
+  "pinned_matrix_complete-full-v2-lm-head.json": {
+    "original_sha256": "5839042c5baeb67ae047077067f2eca99b508d6daaec854d15a08dc7451fd309",
+    "published_sha256": "e196a92f891ce9e48460fa457ac222ea5d2f0f5fc7fe1b8b3fcda7e444f07ac6"
+  },
+  "pinned_matrix_complete-full-v2-mla-fused-a.json": {
+    "original_sha256": "e37a76ac8311f94980d8347f7669cf4c7e7df73fc1dbe62e4d2cbe851eb20fb8",
+    "published_sha256": "2877dc8ef7bfcbe2eaff404055aa000457a59545b98ff7510bffc5b8028a4cd8"
+  },
+  "pinned_matrix_complete-full-v2-mla.json": {
+    "original_sha256": "6730decf335948280ce21b0fea7afb80468032c5ad7352d9cff03ccf38e1dccf",
+    "published_sha256": "aea0985a6ecc4eb7571de9365616718ef58f28d3b61c69e22a001f8273e568b8"
+  },
+  "pinned_matrix_complete-full-v2-shared-mlp.json": {
+    "original_sha256": "a099c900dcb52ebade7b3988839a1f4616c00f76221f53612ae0e07e62251310",
+    "published_sha256": "30d7fef0bced5c74c1b5b4476b51228d9b3f619a82cdf95432c57772de0f3e5d"
+  },
+  "long_matrix_complete-eager-v3-16k-full.json": {
+    "original_sha256": "08355a4030e72c56725a4953bfabdecfa418f43bd953d16b5abaa330b4a072cc",
+    "published_sha256": "4e3a9e7ad0df355eda62626644706b7368e71a21b6743a808dcd050fb7d9d5a3"
+  },
+  "long_matrix_complete-eager-v3-16k-indexer-head.json": {
+    "original_sha256": "00f3f376146e237bd5b5b238915a49ff5ecde2d941a9b53e669b7fe2c4de53cf",
+    "published_sha256": "6ea4a2ae7c2771816a2766bfc878e4476cdc38734666678ead45cc63b4bbf856"
+  },
+  "long_matrix_complete-eager-v3-16k-indexer-key.json": {
+    "original_sha256": "b3b2a2aacb6ced79c95dd18e0cd483349e25d10ca0b44661a3c5d8d127d33af0",
+    "published_sha256": "a1c612b76c121b6fa7adcd7d89eb10df683dcdb43205871fdc6912246c4b6eef"
+  },
+  "long_matrix_complete-eager-v3-16k-indexer-query.json": {
+    "original_sha256": "2a06f6d1be51c3631f0cf6c9753675ddcced879bff444a9716078073f132ae56",
+    "published_sha256": "78228dc577b203a94b99bd3e89b8a7c25f246d73e351769536d8daf8e4a17975"
+  },
+  "long_matrix_complete-eager-v3-16k-kda.json": {
+    "original_sha256": "34f6fc9af5b3b00c06a31d0daa13716f7ac8ec4e2fb2541dc3805beb90005737",
+    "published_sha256": "7c24cca9aa340a8da8bca34b11d0eff80432ea23c266a484500339801bccb87c"
+  },
+  "long_matrix_complete-full-v2-16k-full.json": {
+    "original_sha256": "4283ac6bb8d88a7ef21a7fe28269a944b01230f01cc27b123621d281ab447227",
+    "published_sha256": "34e1a414ead613775296e169c9ca4cb73b0ceaf24b0b2d68a9727c85fb3625ec"
+  },
+  "long_matrix_complete-full-v2-16k-indexer-head.json": {
+    "original_sha256": "3e2bc1f555a55ef14704cec89bc3fb52d0bfb9227ff6064862e5c307df423d78",
+    "published_sha256": "65793c5a6ea450ff2809de4640320d1e65e77628134bfcc9878e721e9cc48738"
+  },
+  "long_matrix_complete-full-v2-16k-indexer-key.json": {
+    "original_sha256": "ee1235281b0654b6b648a031e7c961713749c1574283a59041bf7bd41454d4a9",
+    "published_sha256": "f2c1de3fe864821779cd8c558ed18c9a71db9593bb7c37d34ee45442de103caf"
+  },
+  "long_matrix_complete-full-v2-16k-indexer-query.json": {
+    "original_sha256": "73584e3440fe0e00c75fe64c4ca3f7f0d2ddeac3ee6fd5ababd7d438ad09df04",
+    "published_sha256": "c687c30ed1376bc6d34dff855c97ab8d76f5f3fb4af9165a1d4874c0c67debc2"
+  },
+  "long_matrix_complete-full-v2-16k-kda.json": {
+    "original_sha256": "a3e654f76bacad788ff2ce069be7a59f073b03f6ae71aa3f7047bf0f9779f498",
+    "published_sha256": "4ca233cd9e0840a144cc05efb2dec209463c475a7ac082cfa02307eb1cdb9a23"
+  }
+}

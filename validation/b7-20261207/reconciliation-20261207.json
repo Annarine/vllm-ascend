@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-07",
+  "main": "f18d1589ad5d9ef8d227a5c4b5b7f93e57c5d6ba",
+  "vllm_core": "62d4bc3c7e33b1b6c906e233e6af2d3506c482ca",
+  "published_pr_heads": {
+    "23080": "5cb288c280f0dd30b730fe73ccbafc4cabb0aa0d",
+    "23380": "c6af5c6852f4aa3d200063300b1a2ba7a35b5ae7",
+    "23432": "80d6b6ab007552177e27472028cb34cb26823e08",
+    "23475": "7821c965e7aa7c2723ff332ada07b5c68c724572",
+    "23476": "bf3216f49c242b25888392f3ad1f2faec29b37e1",
+    "23381": "f121ebbe0f5b092cd913da9ef03c59c67706c53c"
+  },
+  "tested_pr_heads": {
+    "23080": "9386f87760b95886d183c56b8379b1ae8d4de08d",
+    "23380": "d9fca71342e709509600d8e4aba776547bf13ac2",
+    "23432": "80d6b6ab007552177e27472028cb34cb26823e08",
+    "23475": "6039af24493306f5b7673944e2042b0567732573",
+    "23476": "3ea7c5e44dcc4406bc2275fe9b3465e0b64e66f1",
+    "23381": "f121ebbe0f5b092cd913da9ef03c59c67706c53c"
+  },
+  "tested_local_combination_commit": "cc5aae5214eb256d439adedb7acf20ed2a84d48f",
+  "reconciled_combined_patch_sha256": "30f8d7e55efcc7e6be3c531ba3284544942cfbaaa9f39edfecd50a25ec0ffaea",
+  "new_npu_jobs_started": false,
+  "historical_hardware_record": "validation-summary.json",
+  "cpu_suites": {
+    "23380": {
+      "returncode": 0,
+      "tests": 96,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 96,
+      "checkout": "23380",
+      "pytest_args": [
+        "-m",
+        "pytest",
+        "-q",
+        "-ra",
+        "tests/ut/lora/test_lora_ops.py",
+        "tests/ut/lora/test_projection_layouts.py",
+        "tests/ut/lora/test_punica_npu.py",
+        "tests/ut/lora/test_torch_ops.py",
+        "tests/ut/lora/test_utils.py"
+      ],
+      "junit": "cpu-20261207/cpu-23380.xml"
+    },
+    "23432": {
+      "returncode": 0,
+      "tests": 354,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 354,
+      "checkout": "23432",
+      "pytest_args": [
+        "-m",
+        "pytest",
+        "-q",
+        "-ra",
+        "tests/ut/attention/test_mla_projection_refs.py",
+        "tests/ut/attention/test_mla_v1.py",
+        "tests/ut/attention/test_sfa_v1.py",
+        "tests/ut/ops/test_mla.py",
+        "tests/ut/ops/test_mla_weight_processing.py"
+      ],
+      "junit": "cpu-20261207/cpu-23432.xml"
+    },
+    "23475": {
+      "returncode": 0,
+      "tests": 67,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 67,
+      "checkout": "23475",
+      "pytest_args": [
+        "-m",
+        "pytest",
+        "-q",
+        "-ra",
+        "tests/ut/lora/test_lora.py",
+        "tests/ut/lora/test_moe_dp.py",
+        "tests/ut/lora/test_moe_dp_pipeline.py",
+        "tests/ut/worker/test_model_runner_v2_lora.py",
+        "tests/ut/worker/test_idle_dummy_config.py",
+        "tests/ut/worker/test_worker_v1.py::TestNPUWorker::test_execute_dummy_batch"
+      ],
+      "junit": "cpu-20261207/cpu-23475.xml"
+    },
+    "23476": {
+      "returncode": 0,
+      "tests": 125,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 125,
+      "checkout": "23476",
+      "pytest_args": [
+        "-m",
+        "pytest",
+        "-q",
+        "-ra",
+        "tests/ut/lora/test_lora.py",
+        "tests/ut/lora/test_moe_dp.py",
+        "tests/ut/lora/test_moe_dp_pipeline.py",
+        "tests/ut/lora/test_moe_activity.py",
+        "tests/ut/worker/test_model_runner_v2_lora.py",
+        "tests/ut/worker/test_idle_dummy_config.py",
+        "tests/ut/worker/test_worker_v1.py::TestNPUWorker::test_execute_dummy_batch",
+        "tests/ut/worker/v2/test_aclgraph_moe_lora.py",
+        "tests/ut/quantization/methods/w8a8/test_w8a8_dynamic.py",
+        "tests/ut/ops/test_routed_experts.py"
+      ],
+      "junit": "cpu-20261207/cpu-23476.xml"
+    },
+    "23381": {
+      "returncode": 0,
+      "tests": 415,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 415,
+      "checkout": "23381",
+      "pytest_args": [
+        "-m",
+        "pytest",
+        "-q",
+        "-ra",
+        "tests/ut/attention/test_mla_lora.py",
+        "tests/ut/attention/test_mla_lora_cpu.py",
+        "tests/ut/attention/test_mla_projection_refs.py",
+        "tests/ut/attention/test_mla_v1.py",
+        "tests/ut/attention/test_sfa_v1.py",
+        "tests/ut/ops/test_mla.py",
+        "tests/ut/ops/test_mla_weight_processing.py"
+      ],
+      "junit": "cpu-20261207/cpu-23381.xml"
+    },
+    "23080": {
+      "returncode": 0,
+      "tests": 166,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 166,
+      "checkout": "combined-prerequisites",
+      "pytest_args": [
+        "-m",
+        "pytest",
+        "-q",
+        "-ra",
+        "tests/ut/lora/test_glm5next_integration.py",
+        "tests/ut/attention/test_indexer_kpool_tp_shard.py"
+      ],
+      "junit": "cpu-20261207/cpu-23080.xml"
+    },
+    "integration": {
+      "returncode": 0,
+      "tests": 828,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 828,
+      "checkout": "integration",
+      "pytest_args": [
+        "-m",
+        "pytest",
+        "-q",
+        "-ra",
+        "tests/ut/lora",
+        "tests/ut/attention/test_mla_projection_refs.py",
+        "tests/ut/attention/test_mla_lora.py",
+        "tests/ut/attention/test_mla_lora_cpu.py",
+        "tests/ut/attention/test_mla_v1.py",
+        "tests/ut/attention/test_sfa_v1.py",
+        "tests/ut/attention/test_indexer_kpool_tp_shard.py",
+        "tests/ut/ops/test_mla.py",
+        "tests/ut/ops/test_mla_weight_processing.py",
+        "tests/ut/ops/test_device_counts.py",
+        "tests/ut/worker/test_model_runner_v2_lora.py",
+        "tests/ut/worker/test_idle_dummy_config.py",
+        "tests/ut/worker/v2/test_aclgraph_moe_lora.py",
+        "tests/ut/quantization/methods/w8a8/test_w8a8_dynamic.py"
+      ],
+      "junit": "cpu-20261207/cpu-integration.xml"
+    }
+  },
+  "source_reconciliation": {
+    "23080": "Upstream wrapper/Punica state and deployment target filtering replace the removed private indexer API.",
+    "23380": "Constrained OOT/core-derived fused projection wrapper selection and negative layout coverage.",
+    "23432": "No missing local semantic fix; current-main integration and reference regression retained.",
+    "23475": "Unquantized EP global-ID-table binding and idle/EPLB compatibility.",
+    "23476": "Same B1-B3 prerequisite, with only the independent B8 incremental scope. No new benchmark.",
+    "23381": "Backward-compatible no-LoRA initializer, stacked on current B4 reference coverage."
+  },
+  "reproducer_selftests": {
+    "shape_blueprint_matches_historical_mapping": true,
+    "fresh_fixture_determinism": true,
+    "zero_adapter_B": true,
+    "retained_513_pairs_recomputed": true,
+    "altered_logprob_rejected": true
+  },
+  "b7_unchanged_head": "95e2b0614042bac8d865670ea3435d3ca10ec82e",
+  "remaining": [
+    "Full Linux CI",
+    "Hardware acceptance of the reconciled heads",
+    "Original full-layer/quantized/model-quality acceptance"
+  ],
+  "cpu_execution": "CPU-only repository mocks, TORCH_DEVICE_BACKEND_AUTOLOAD=0, with a test-only npu-smi stub. No NPU or model job started."
+}

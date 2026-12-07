@@ -1,0 +1,4740 @@
+{
+  "status": "passed",
+  "tolerance": 0.001,
+  "groups": [
+    {
+      "group": "experts",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "full",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "kda",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "kda-packed",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "mla",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "mla-fused-a",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "dense-mlp",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "shared-mlp",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "embedding",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "lm-head",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "indexer-key",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "indexer-head",
+      "pairs": 38,
+      "passed": 38
+    },
+    {
+      "group": "indexer-query",
+      "pairs": 38,
+      "passed": 38
+    }
+  ],
+  "long_groups": [
+    {
+      "group": "kda",
+      "pairs": 2,
+      "passed": 2
+    },
+    {
+      "group": "full",
+      "pairs": 2,
+      "passed": 2
+    },
+    {
+      "group": "indexer-key",
+      "pairs": 5,
+      "passed": 5
+    },
+    {
+      "group": "indexer-head",
+      "pairs": 5,
+      "passed": 5
+    },
+    {
+      "group": "indexer-query",
+      "pairs": 5,
+      "passed": 5
+    }
+  ],
+  "pairs": [
+    {
+      "group": "experts",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "experts",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "full",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "kda-packed",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "mla-fused-a",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "dense-mlp",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "shared-mlp",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "embedding",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "lm-head",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-key",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-head",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "auto-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "auto-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "auto-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "auto-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "auto-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "auto-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "auto-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp0-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-long-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-long-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-long-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-short-0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-short-1-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-short-2-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-short-3-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-short-4-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-short-5-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "dp1-short-6-zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "lifecycle-A-after-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "lifecycle-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "lifecycle-base-after-unload",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "lifecycle-reference-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "lifecycle-reference-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "lifecycle-reloaded-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "lifecycle-reloaded-C",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "mixed-0-dp0-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "mixed-0-dp1-B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "mixed-1-dp0-glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "indexer-query",
+      "tag": "mixed-1-dp1-A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-kda",
+      "index": 0,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-kda",
+      "index": 1,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-full",
+      "index": 0,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-full",
+      "index": 1,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-key",
+      "index": 0,
+      "model": "glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-key",
+      "index": 1,
+      "model": "zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-key",
+      "index": 2,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-key",
+      "index": 3,
+      "model": "B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-key",
+      "index": 4,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-head",
+      "index": 0,
+      "model": "glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-head",
+      "index": 1,
+      "model": "zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-head",
+      "index": 2,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-head",
+      "index": 3,
+      "model": "B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-head",
+      "index": 4,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-query",
+      "index": 0,
+      "model": "glm53-lora-complete-8layers",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-query",
+      "index": 1,
+      "model": "zero",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-query",
+      "index": 2,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-query",
+      "index": 3,
+      "model": "B",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    },
+    {
+      "group": "16k-indexer-query",
+      "index": 4,
+      "model": "A",
+      "same_tokens": true,
+      "max_selected_logprob_diff": 0.0,
+      "first_step_common_top20_error": 0.0,
+      "first_step_common_tokens": 20,
+      "passed": true
+    }
+  ],
+  "pair_count": 513,
+  "passed_pair_count": 513,
+  "max_selected_logprob_diff": 0.0,
+  "max_first_step_common_top20_error": 0.0
+}
