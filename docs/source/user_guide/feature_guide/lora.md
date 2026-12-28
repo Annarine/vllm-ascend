@@ -63,7 +63,9 @@ For unquantized models, eager, `NONE` and `PIECEWISE` retain their existing AllT
 
 Use `--enable-lora` for KDA, MLA and MLP text projections, including shared experts. KDA packs `q_proj`, `k_proj`, `v_proj`, `b_proj`, `f_a_proj` and `g_a_proj`. MLA packs `q_a_proj` and `kv_a_proj_with_mqa`. To include `lm_head`, explicitly select it in `--lora-target-modules` or use `--enable-lora-embedding-modules` with unrestricted targets.
 
-Exclude `embed_tokens`, absorbed `kv_b_proj` and the KPool indexer (`wq_b`, `wk`, `weights_proj`) from the adapter. Disable fully sharded LoRA, MoE sequence parallelism and the separate KDA input-projection TP group.
+For the KPool indexer, `wq_b` adapts queries, `wk` changes the cached keys and `weights_proj` changes the scoring weights. Use `--lora-target-modules wq_b wk weights_proj` to select just those projections.
+
+Exclude `embed_tokens` and absorbed `kv_b_proj` from the adapter. Use PCP and DCP sizes of 1. Disable fully sharded LoRA, MoE sequence parallelism and the separate KDA input-projection TP group.
 
 ## LoRA Parameters
 
